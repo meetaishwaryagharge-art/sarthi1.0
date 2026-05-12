@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services – Suketu Sarthi Insurance & Investments</title>
+<meta name="description" content="Life insurance, health insurance, mutual funds, retirement planning, vehicle and property insurance. Expert advisory in Thane, Mumbai since 1994.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #2D1F6E;
+    --navy-light: #3D2E8A;
+    --gold: #1BA8A0;
+    --gold-pale: #E0F7F6;
+    --white: #ffffff;
+    --off-white: #F8F7FC;
+    --text: #2D1F6E;
+    --text-muted: #7B6EC4;
+    --border: #D8D0F0;
+    --green: #3aaa7a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--off-white); color: var(--text); line-height: 1.6; }
+
+  /* ── NAV ── */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(45,31,110,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(27,168,160,0.2); padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 70px; }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+.nav-logo-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border-radius: 0;
+    overflow: visible;
+}
+  .logo {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 0;
+}
+  .nav-logo-text { display: flex; flex-direction: column; }
+  .nav-logo-text .brand {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--white);
+    letter-spacing: 1.5px;
+    line-height: 1.2;
+  }
+  .nav-logo-text .tagline {
+    font-size: 9px;
+    color: #3aaa7a;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .nav-links { display: flex; gap: 8px; list-style: none; align-items: center; }
+  .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 13px; font-weight: 500; padding: 8px 14px; border-radius: 4px; transition: all 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: white; background: rgba(27,168,160,0.1); }
+  .nav-cta { background: var(--green) !important; color: var(--navy) !important; font-weight: 600 !important; padding: 9px 20px !important; border-radius: 4px !important; }
+  .logo { height: 50px; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; background: none; border: none; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: all 0.3s; }
+  .mobile-nav { display: none; position: fixed; top: 68px; left: 0; right: 0; background: rgba(30,18,80,0.98); backdrop-filter: blur(16px); padding: 20px; flex-direction: column; gap: 8px; z-index: 999; border-bottom: 1px solid rgba(27,168,160,0.2); }
+  .mobile-nav.open { display: flex; }
+  .mobile-nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 15px; font-weight: 500; padding: 12px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06); transition: all 0.2s; }
+  .mobile-nav a:hover { background: rgba(27,168,160,0.1); color: var(--green); }
+  .mobile-nav .mob-cta { background: var(--green); color: var(--navy) !important; font-weight: 700; text-align: center; border-color: var(--green); }
+
+  /* ── HERO ── */
+  .page-hero {
+    position: relative; overflow: hidden;
+    min-height: 580px; display: flex; align-items: flex-end; padding: 0;
+  }
+  .hero-bg { position: absolute; inset: 0; background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&q=80'); background-size: cover; background-position: center 35%; filter: brightness(0.28); }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(45,31,110,0.92) 40%, rgba(27,168,160,0.12) 100%); }
+  .page-hero-inner { position: relative; z-index: 2; max-width: 760px; padding: 140px 5% 72px; }
+  .page-label { font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--green); margin-bottom: 14px; display: block; }
+  .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(36px, 5vw, 58px); font-weight: 700; color: var(--white); line-height: 1.15; margin-bottom: 18px; }
+  .page-hero h1 em { font-style: italic; color: var(--green); }
+  .page-hero p { font-size: 17px; color: rgba(255,255,255,0.65); max-width: 580px; line-height: 1.75; margin-bottom: 36px; }
+  .hero-service-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .hero-pill { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 6px 16px; font-size: 12.5px; color: rgba(255,255,255,0.75); }
+
+  /* ── SERVICE NAV ── */
+  .service-nav { background: var(--white); border-bottom: 1px solid var(--border); padding: 0 5%; position: sticky; top: 70px; z-index: 50; overflow-x: auto; scrollbar-width: none; }
+  .service-nav::-webkit-scrollbar { display: none; }
+  .service-nav-inner { display: flex; gap: 0; min-width: max-content; }
+  .service-nav a { display: flex; align-items: center; gap: 7px; padding: 16px 18px; font-size: 13px; font-weight: 500; color: var(--text-muted); text-decoration: none; border-bottom: 3px solid transparent; transition: all 0.2s; white-space: nowrap; }
+  .service-nav a:hover { color: var(--navy); border-bottom-color: var(--green); }
+
+  /* ── SERVICES OVERVIEW CARDS (top grid) ── */
+  .overview-section { padding: 72px 5% 0; background: var(--off-white); }
+  .overview-label { font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--green); margin-bottom: 10px; }
+  .overview-title { font-family: 'Playfair Display', serif; font-size: clamp(26px,3vw,38px); font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .overview-sub { font-size: 15px; color: #3D2E8A; max-width: 560px; line-height: 1.7; margin-bottom: 40px; }
+  .overview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-bottom: 72px; }
+  .ov-card {
+    border-radius: 14px; overflow: hidden; border: 1px solid var(--border);
+    background: var(--white); cursor: pointer; text-decoration: none;
+    transition: all 0.3s; display: block;
+    box-shadow: 0 2px 12px rgba(45,31,110,0.06);
+  }
+  .ov-card:hover { transform: translateY(-5px); box-shadow: 0 16px 48px rgba(45,31,110,0.14); border-color: var(--green); }
+  .ov-card-img { height: 180px; overflow: hidden; position: relative; }
+  .ov-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+  .ov-card:hover .ov-card-img img { transform: scale(1.06); }
+  .ov-card-img-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(45,31,110,0.55)); }
+  .ov-card-icon { position: absolute; bottom: 12px; left: 16px; font-size: 22px; }
+  .ov-card-body { padding: 18px 20px 22px; }
+  .ov-card-body h4 { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--navy); margin-bottom: 6px; }
+  .ov-card-body p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+  .ov-card-link { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; color: var(--green); margin-top: 10px; }
+
+  /* ── SERVICE SECTION ── */
+  .service-section { padding: 88px 5%; }
+  .service-section:nth-child(even) { background: var(--white); }
+  .service-section.dark-bg { background: var(--navy) !important; }
+
+  .service-inner { display: grid; grid-template-columns: 1fr 1.35fr; gap: 64px; align-items: start; }
+  .service-inner.reverse { grid-template-columns: 1.35fr 1fr; }
+  .service-inner.reverse .service-info { order: 2; }
+  .service-inner.reverse .service-visual { order: 1; }
+
+  .service-tag { font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: block; }
+  .service-title { font-family: 'Playfair Display', serif; font-size: clamp(26px, 3vw, 38px); font-weight: 700; color: var(--navy); line-height: 1.25; margin-bottom: 16px; }
+  .service-desc { font-size: 15px; color: #3D2E8A; line-height: 1.8; margin-bottom: 22px; }
+  .ideal-for { background: var(--gold-pale); border: 1px solid rgba(27,168,160,0.3); border-radius: 10px; padding: 18px 22px; margin-bottom: 22px; }
+  .ideal-for .label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); margin-bottom: 6px; }
+  .ideal-for p { font-size: 14px; color: var(--navy); line-height: 1.6; }
+  .service-features { list-style: none; margin-bottom: 28px; }
+  .service-features li { font-size: 14px; color: #3D2E8A; padding: 9px 0; border-bottom: 1px solid var(--border); display: flex; align-items: flex-start; gap: 10px; }
+  .service-features li:last-child { border-bottom: none; }
+  .service-features li::before { content: '✓'; color: var(--green); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+  /* ── SERVICE VISUAL (image + card stacked) ── */
+  .service-visual { display: flex; flex-direction: column; gap: 20px; }
+  .svc-img-wrap {
+    border-radius: 16px; overflow: hidden;
+    height: 260px; position: relative;
+    box-shadow: 0 12px 40px rgba(45,31,110,0.15);
+  }
+  .svc-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .svc-img-wrap .svc-img-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(45,31,110,0.5)); pointer-events: none; }
+  .svc-img-caption { position: absolute; bottom: 14px; left: 18px; right: 18px; font-size: 12px; color: rgba(255,255,255,0.85); font-weight: 500; letter-spacing: 0.3px; }
+
+  /* detail card */
+  .detail-card { background: var(--navy); border-radius: 16px; padding: 32px; color: var(--white); position: relative; overflow: hidden; }
+  .detail-card::before { content: attr(data-icon); font-size: 110px; position: absolute; top: -18px; right: -16px; opacity: 0.06; pointer-events: none; }
+  .detail-card-icon { font-size: 34px; margin-bottom: 14px; display: block; position: relative; z-index: 2; }
+  .detail-card h3 { font-family: 'Playfair Display', serif; font-size: 19px; color: var(--green); margin-bottom: 10px; position: relative; z-index: 2; }
+  .detail-card p { font-size: 13.5px; color: rgba(255,255,255,0.55); line-height: 1.7; margin-bottom: 18px; position: relative; z-index: 2; }
+  .detail-card .faq-list { list-style: none; position: relative; z-index: 2; }
+  .detail-card .faq-list li { font-size: 13px; color: rgba(255,255,255,0.5); padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  .detail-card .faq-list li:last-child { border-bottom: none; }
+  .detail-card .faq-list li strong { color: rgba(255,255,255,0.85); display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 2px; }
+
+  /* ── PROCESS BAND ── */
+  .process-band {
+    position: relative; overflow: hidden; padding: 72px 5%;
+    background: var(--navy);
+  }
+  .process-band-bg { position: absolute; inset: 0; background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80'); background-size: cover; background-position: center 15%; filter: brightness(0.08) saturate(0.5); }
+  .process-band-inner { position: relative; z-index: 2; text-align: center; }
+  .process-band-inner .section-label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--green); margin-bottom: 10px; }
+  .process-band-inner h2 { font-family: 'Playfair Display', serif; font-size: clamp(26px,3.5vw,38px); color: var(--white); margin-bottom: 12px; }
+  .process-band-inner p { font-size: 15px; color: rgba(255,255,255,0.55); max-width: 520px; margin: 0 auto 48px; line-height: 1.75; }
+  .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .p-step { text-align: center; }
+  .p-step-num { width: 48px; height: 48px; border-radius: 50%; background: rgba(58,170,122,0.15); border: 2px solid rgba(58,170,122,0.35); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--green); margin: 0 auto 14px; }
+  .p-step h4 { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--white); margin-bottom: 8px; }
+  .p-step p { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.65; }
+  .p-step-connector { display: none; }
+
+  /* ── BUTTONS ── */
+  .btn-primary { background: var(--green); color: var(--navy); font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600; padding: 14px 28px; border-radius: 4px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.25s; border: 2px solid var(--green); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(58,170,122,0.35); }
+  .btn-secondary { background: transparent; color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 14px 28px; border-radius: 4px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.25s; border: 2px solid rgba(255,255,255,0.25); }
+  .btn-secondary:hover { border-color: var(--green); color: var(--green); }
+
+  /* ── CTA BAND ── */
+  .cta-band { position: relative; overflow: hidden; text-align: center; padding: 88px 5%; }
+  .cta-band-bg { position: absolute; inset: 0; background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1400&q=80'); background-size: cover; background-position: center; filter: brightness(0.15); }
+  .cta-band-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(45,31,110,0.97), rgba(27,168,160,0.18)); }
+  .cta-band-inner { position: relative; z-index: 2; }
+  .cta-band h2 { font-family: 'Playfair Display', serif; font-size: clamp(28px,3.5vw,42px); color: var(--white); margin-bottom: 16px; }
+  .cta-band p { color: rgba(255,255,255,0.6); font-size: 16px; margin-bottom: 36px; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .cta-actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+  /* ── FOOTER ── */
+  footer { background: #1A1040; color: rgba(255,255,255,0.6); padding: 60px 5% 30px; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
+  .footer-brand p { font-size: 13.5px; line-height: 1.75; margin-top: 16px; color: rgba(255,255,255,0.45); }
+  .footer-col h5 { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); margin-bottom: 16px; }
+  .footer-col a { display: block; font-size: 13.5px; color: rgba(255,255,255,0.5); text-decoration: none; margin-bottom: 10px; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--green); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: rgba(255,255,255,0.3); flex-wrap: wrap; gap: 10px; }
+  .whatsapp-float { position: fixed; bottom: 28px; right: 28px; width: 54px; height: 54px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; box-shadow: 0 4px 20px rgba(37,211,102,0.4); z-index: 999; text-decoration: none; transition: all 0.3s; }
+  .whatsapp-float:hover { transform: scale(1.1); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1000px) {
+    .overview-grid { grid-template-columns: repeat(2, 1fr); }
+    .process-steps { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 900px) {
+    .service-inner, .service-inner.reverse { grid-template-columns: 1fr; }
+    .service-inner.reverse .service-info, .service-inner.reverse .service-visual { order: unset; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .service-section { padding: 60px 4%; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .overview-grid { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; gap: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon"><img src="Logo.jpg" class="logo" alt="Logo"></div>
+    <div class="nav-logo-text">
+      <span class="brand">SUKETU SARTHI®</span>
+      <span class="tagline">Insurance & Investments</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    
+  </ul>
+  <button class="hamburger" onclick="document.getElementById('mobileNav').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">ℹ️ About</a>
+  <a href="services.html">🛡️ Services</a>
+  <a href="testimonials.html">⭐ Testimonials</a>
+  <a href="contact.html" class="mob-cta">📋 Book a Free Review</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="page-hero" style="padding:0;">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="page-hero-inner">
+    <span class="page-label">Our Services</span>
+    <h1>Every Product, Chosen<br><em>With You in Mind</em></h1>
+    <p>From protecting your family to building lasting wealth — we offer every service you need from a single, trusted advisor you've known for years.</p>
+    <div class="hero-service-pills">
+      <span class="hero-pill">🛡️ Life Insurance</span>
+      <span class="hero-pill">❤️ Health Insurance</span>
+      <span class="hero-pill">📈 Mutual Funds</span>
+      <span class="hero-pill">🌅 Retirement</span>
+      <span class="hero-pill">🚗 Vehicle Insurance</span>
+      <span class="hero-pill">🏠 Property Insurance</span>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ── SERVICES OVERVIEW GRID ── -->
+<section class="overview-section">
+  <div class="overview-label">What We Offer</div>
+  <h2 class="overview-title">Six Ways We Protect & Grow Your Wealth</h2>
+  <p class="overview-sub">All products. One trusted advisor. Three decades of experience ensuring your money works harder than your worries.</p>
+  <div class="overview-grid">
+
+    <a href="#life" class="ov-card">
+      <div class="ov-card-img">
+        <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=600&q=80" alt="Life Insurance – family protection" loading="lazy">
+        <div class="ov-card-img-overlay"></div>
+        <span class="ov-card-icon">🛡️</span>
+      </div>
+      <div class="ov-card-body">
+        <h4>Life Insurance</h4>
+        <p>Secure your family's future with term plans, ULIPs, endowment and money-back policies.</p>
+        <span class="ov-card-link">Learn more →</span>
+      </div>
+    </a>
+
+    <a href="#health" class="ov-card">
+      <div class="ov-card-img">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80" alt="Health Insurance – medical coverage" loading="lazy">
+        <div class="ov-card-img-overlay"></div>
+        <span class="ov-card-icon">❤️</span>
+      </div>
+      <div class="ov-card-body">
+        <h4>Health Insurance</h4>
+        <p>Comprehensive medical coverage for individuals, families, and senior citizens.</p>
+        <span class="ov-card-link">Learn more →</span>
+      </div>
+    </a>
+
+    <a href="#mutual-funds" class="ov-card">
+      <div class="ov-card-img">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=80" alt="Mutual Funds – wealth building" loading="lazy">
+        <div class="ov-card-img-overlay"></div>
+        <span class="ov-card-icon">📈</span>
+      </div>
+      <div class="ov-card-body">
+        <h4>Mutual Fund Investments</h4>
+        <p>Goal-based SIP planning, portfolio management, and tax-efficient wealth building.</p>
+        <span class="ov-card-link">Learn more →</span>
+      </div>
+    </a>
+
+    <a href="#retirement" class="ov-card">
+      <div class="ov-card-img">
+        <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?w=600&q=80" alt="Retirement Planning – financial freedom" loading="lazy">
+        <div class="ov-card-img-overlay"></div>
+        <span class="ov-card-icon">🌅</span>
+      </div>
+      <div class="ov-card-body">
+        <h4>Retirement & Pension Planning</h4>
+        <p>NPS, PPF, pension plans, and SIP strategies designed for a secure retirement.</p>
+        <span class="ov-card-link">Learn more →</span>
+      </div>
+    </a>
+
+    <a href="#vehicle" class="ov-card">
+      <div class="ov-card-img">
+        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&q=80" alt="Vehicle Insurance – motor cover" loading="lazy">
+        <div class="ov-card-img-overlay"></div>
+        <span class="ov-card-icon">🚗</span>
+      </div>
+      <div class="ov-card-body">
+        <h4>Vehicle Insurance</h4>
+        <p>Comprehensive car and two-wheeler cover with the right add-ons and quick claims support.</p>
+        <span class="ov-card-link">Learn more →</span>
+      </div>
+    </a>
+
+    <a href="#property" class="ov-card">
+      <div class="ov-card-img">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="Property Insurance – home protection" loading="lazy">
+        <div class="ov-card-img-overlay"></div>
+        <span class="ov-card-icon">🏠</span>
+      </div>
+      <div class="ov-card-body">
+        <h4>Property Insurance</h4>
+        <p>Protect your home, contents, and commercial premises from fire, flood, and theft.</p>
+        <span class="ov-card-link">Learn more →</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     LIFE INSURANCE
+══════════════════════════════════════════ -->
+<section class="service-section" id="life" style="background: var(--white);">
+  <div class="service-inner">
+    <div class="service-info">
+      <span class="service-tag">Protection Planning</span>
+      <h2 class="service-title">Life Insurance</h2>
+      <p class="service-desc">Your family's financial security shouldn't depend on your presence. The right life insurance plan ensures your loved ones maintain their lifestyle, clear debts, and achieve their goals — even in your absence.</p>
+      <div class="ideal-for">
+        <div class="label">Ideal For</div>
+        <p>Young families, sole breadwinners, homeowners with loans, parents planning for children's education, and business owners with partners or employees.</p>
+      </div>
+      <ul class="service-features">
+        <li>Term plans for maximum pure protection</li>
+        <li>Endowment & money-back plans for savings + cover</li>
+        <li>ULIPs for market-linked insurance + investment</li>
+        <li>Child education plans & annuity-based life cover</li>
+        <li>Guidance on right sum assured calculation</li>
+        <li>Claim support and nomination advisory</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">📋 Get Life Insurance Advice</a>
+    </div>
+    <div class="service-visual">
+      <div class="svc-img-wrap">
+        <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&q=80" alt="Family protected by life insurance" loading="lazy">
+        <div class="svc-img-overlay"></div>
+        <div class="svc-img-caption">Protecting every family milestone — from first home to your children's education</div>
+      </div>
+      <div class="detail-card" data-icon="🛡️">
+        <span class="detail-card-icon">🛡️</span>
+        <h3>What Should You Know?</h3>
+        <p>Many people are under-insured or in the wrong product. Here's what we address in every life insurance consultation:</p>
+        <ul class="faq-list">
+          <li><strong>How much cover do I actually need?</strong>Typically 15–20× your annual income, considering debts and dependents.</li>
+          <li><strong>Term vs Endowment vs ULIP — which is right?</strong>Depends on your age, income, and goals. We explain all options clearly.</li>
+          <li><strong>What happens if I miss a premium?</strong>Grace periods, lapse rules, and revival options vary — we guide you.</li>
+          <li><strong>How do I make a claim?</strong>We assist your family through the entire claim process — documentation and follow-up.</li>
+          <li><strong>Can I add riders?</strong>Critical illness, accidental disability, waiver of premium — we advise the right add-ons.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     HEALTH INSURANCE
+══════════════════════════════════════════ -->
+<section class="service-section" id="health" style="background: var(--off-white);">
+  <div class="service-inner reverse">
+    <div class="service-visual">
+      <div class="svc-img-wrap">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80" alt="Health insurance and medical care" loading="lazy">
+        <div class="svc-img-overlay"></div>
+        <div class="svc-img-caption">Cashless hospitalisation access across 5,000+ network hospitals nationwide</div>
+      </div>
+      <div class="detail-card" data-icon="❤️">
+        <span class="detail-card-icon">❤️‍🩹</span>
+        <h3>What Should You Know?</h3>
+        <p>Medical costs in India are rising at 14% annually. A good health plan is now essential, not optional:</p>
+        <ul class="faq-list">
+          <li><strong>Family floater vs individual — which is better?</strong>Depends on your family's age, health history, and usage pattern.</li>
+          <li><strong>What's a waiting period?</strong>Pre-existing conditions usually have 2–4 year waits — buy early for full benefit.</li>
+          <li><strong>What's not covered?</strong>Cosmetic surgery, dental, and certain treatments — we explain exclusions clearly.</li>
+          <li><strong>How does cashless hospitalisation work?</strong>We help you choose plans with strong network hospitals near your home.</li>
+          <li><strong>Do I need a top-up plan?</strong>Super top-ups offer high cover at low cost — often the smartest add-on.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="service-info">
+      <span class="service-tag">Medical Coverage</span>
+      <h2 class="service-title">Health Insurance</h2>
+      <p class="service-desc">One hospitalisation without insurance can wipe out years of savings. A well-structured health plan protects your family's finances while ensuring access to quality care without compromise.</p>
+      <div class="ideal-for">
+        <div class="label">Ideal For</div>
+        <p>Families of all sizes, self-employed individuals without employer cover, senior citizens, people with pre-existing conditions, and those seeking critical illness cover.</p>
+      </div>
+      <ul class="service-features">
+        <li>Individual, family floater & senior citizen plans</li>
+        <li>Critical illness & cancer-specific cover</li>
+        <li>Top-up and super top-up plans</li>
+        <li>Maternity and newborn cover</li>
+        <li>Cashless hospitalisation across major hospitals</li>
+        <li>Policy renewal tracking and claims support</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">📋 Find the Right Health Plan</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     HOW IT WORKS BAND
+══════════════════════════════════════════ -->
+<div class="process-band">
+  <div class="process-band-bg"></div>
+  <div class="process-band-inner">
+    <span class="section-label">Our Process</span>
+    <h2>How We Work With You</h2>
+    <p>A straightforward four-step process — from your first call to ongoing lifetime support.</p>
+    <div class="process-steps">
+      <div class="p-step">
+        <div class="p-step-num">1</div>
+        <h4>Free Consultation</h4>
+        <p>We listen to your financial goals, life stage, and concerns — no product pitch, just honest conversation.</p>
+      </div>
+      <div class="p-step">
+        <div class="p-step-num">2</div>
+        <h4>Needs Analysis</h4>
+        <p>We review your existing cover, income, liabilities, and future goals to identify real gaps.</p>
+      </div>
+      <div class="p-step">
+        <div class="p-step-num">3</div>
+        <h4>Personalised Recommendation</h4>
+        <p>We compare options across providers and recommend only what genuinely fits — explained in plain language.</p>
+      </div>
+      <div class="p-step">
+        <div class="p-step-num">4</div>
+        <h4>Ongoing Support</h4>
+        <p>Annual portfolio reviews, claim assistance, and policy updates as your life evolves.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     MUTUAL FUNDS
+══════════════════════════════════════════ -->
+<section class="service-section" id="mutual-funds" style="background: var(--white);">
+  <div class="service-inner">
+    <div class="service-info">
+      <span class="service-tag">Wealth Building</span>
+      <h2 class="service-title">Mutual Fund Investments</h2>
+      <p class="service-desc">Building wealth isn't about picking the hottest fund — it's about consistent investing aligned with your goals. We design SIP plans that grow your money steadily, tax-efficiently, and in line with your risk profile.</p>
+      <div class="ideal-for">
+        <div class="label">Ideal For</div>
+        <p>Salaried professionals starting SIPs, HNIs diversifying portfolios, parents planning for children's education, and anyone seeking inflation-beating returns over 5+ year horizons.</p>
+      </div>
+      <ul class="service-features">
+        <li>Goal-based SIP planning (education, home, retirement)</li>
+        <li>Risk profiling and asset allocation advisory</li>
+        <li>Equity, debt, hybrid & international fund selection</li>
+        <li>Tax planning via ELSS funds (Section 80C)</li>
+        <li>Annual portfolio review and rebalancing</li>
+        <li>Lump-sum investment guidance for windfall amounts</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">📊 Start Your SIP Journey</a>
+    </div>
+    <div class="service-visual">
+      <div class="svc-img-wrap">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" alt="Mutual fund growth chart investment" loading="lazy">
+        <div class="svc-img-overlay"></div>
+        <div class="svc-img-caption">Disciplined SIPs compound quietly — and powerfully — over time</div>
+      </div>
+      <div class="detail-card" data-icon="📈">
+        <span class="detail-card-icon">📈</span>
+        <h3>What Should You Know?</h3>
+        <p>Mutual funds are for everyone — not just the wealthy or financially savvy. Key guidance we provide:</p>
+        <ul class="faq-list">
+          <li><strong>How much should I start with?</strong>SIPs can begin at ₹500/month. We size your investment to your income and goal.</li>
+          <li><strong>Which funds are best right now?</strong>We focus on long-term fit over short-term performance rankings.</li>
+          <li><strong>What about market crashes?</strong>SIP investors actually benefit from corrections. We coach you to stay disciplined.</li>
+          <li><strong>When should I sell?</strong>When your goal is met — not when markets fall. We guide this decision.</li>
+          <li><strong>Are my returns taxable?</strong>LTCG and STCG rules apply — we advise on tax-efficient withdrawal timing.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     RETIREMENT
+══════════════════════════════════════════ -->
+<section class="service-section" id="retirement" style="background: var(--off-white);">
+  <div class="service-inner reverse">
+    <div class="service-visual">
+      <div class="svc-img-wrap">
+        <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?w=800&q=80" alt="Retirement planning peaceful life" loading="lazy">
+        <div class="svc-img-overlay"></div>
+        <div class="svc-img-caption">Every decade of delay roughly doubles the monthly investment needed</div>
+      </div>
+      <div class="detail-card" data-icon="🌅">
+        <span class="detail-card-icon">🌅</span>
+        <h3>What Should You Know?</h3>
+        <p>Most people underestimate how much they'll need. Our retirement advisory addresses these gaps:</p>
+        <ul class="faq-list">
+          <li><strong>How big does my corpus need to be?</strong>Usually 25–30× your annual expenses, accounting for inflation over 25+ years.</li>
+          <li><strong>What's the best vehicle — NPS, PPF, or MF?</strong>Depends on your tax bracket, risk appetite, and withdrawal flexibility needed.</li>
+          <li><strong>When should I start?</strong>Yesterday. Every 10-year delay roughly doubles the monthly SIP needed.</li>
+          <li><strong>How do I generate regular income post-retirement?</strong>Systematic withdrawal plans, annuities, and dividend options — we design the mix.</li>
+          <li><strong>What about medical costs in old age?</strong>We integrate health cover planning as part of retirement financial planning.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="service-info">
+      <span class="service-tag">Retirement Planning</span>
+      <h2 class="service-title">Retirement & Pension Planning</h2>
+      <p class="service-desc">A comfortable retirement requires planning decades in advance. We help you build a corpus that sustains your lifestyle long after your income stops — with the right mix of growth, safety, and liquidity.</p>
+      <div class="ideal-for">
+        <div class="label">Ideal For</div>
+        <p>Working professionals aged 25–55, self-employed individuals without PF cover, early retirees planning FIRE, and those reviewing existing retirement portfolios.</p>
+      </div>
+      <ul class="service-features">
+        <li>Retirement corpus goal calculation</li>
+        <li>NPS, PPF, pension plan advisory</li>
+        <li>SIP-based long-term wealth building</li>
+        <li>Systematic Withdrawal Plan structuring</li>
+        <li>Tax-efficient retirement income design</li>
+        <li>Legacy and estate planning guidance</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">🌅 Plan Your Retirement</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     VEHICLE INSURANCE
+══════════════════════════════════════════ -->
+<section class="service-section" id="vehicle" style="background: var(--white);">
+  <div class="service-inner">
+    <div class="service-info">
+      <span class="service-tag">Vehicle Protection</span>
+      <h2 class="service-title">Vehicle Insurance</h2>
+      <p class="service-desc">Vehicle insurance is mandatory — but not all policies are equal. We help you choose the right comprehensive plan, understand what's covered, and get claims processed quickly when needed.</p>
+      <div class="ideal-for">
+        <div class="label">Ideal For</div>
+        <p>Car and two-wheeler owners, commercial vehicle owners, fleet operators, and anyone looking to renew or upgrade their motor insurance policy.</p>
+      </div>
+      <ul class="service-features">
+        <li>Comprehensive and third-party only plans</li>
+        <li>New car / bike insurance</li>
+        <li>Annual policy renewal reminders</li>
+        <li>Zero-depreciation and engine protection add-ons</li>
+        <li>Quick claim filing assistance</li>
+        <li>Comparison across all major motor insurers</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">🚗 Insure Your Vehicle</a>
+    </div>
+    <div class="service-visual">
+      <div class="svc-img-wrap">
+        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80" alt="Vehicle insurance car protection" loading="lazy">
+        <div class="svc-img-overlay"></div>
+        <div class="svc-img-caption">Comprehensive cover with zero-depreciation add-ons — so claims don't cost you extra</div>
+      </div>
+      <div class="detail-card" data-icon="🚗">
+        <span class="detail-card-icon">🚗</span>
+        <h3>Key Add-ons We Advise</h3>
+        <p>The right add-ons can dramatically reduce out-of-pocket costs during a claim:</p>
+        <ul class="faq-list">
+          <li><strong>Zero Depreciation Cover</strong>Claim full repair cost without depreciation deduction — worth every rupee for new vehicles.</li>
+          <li><strong>Engine & Gearbox Protection</strong>Covers damage from water ingression and mechanical failure — essential in monsoon-heavy regions.</li>
+          <li><strong>Roadside Assistance</strong>Emergency towing, fuel delivery, and key-lost support — 24/7 nationwide.</li>
+          <li><strong>Return to Invoice</strong>In a total loss, get the original purchase price — not the market value — of your vehicle.</li>
+          <li><strong>NCB Protection</strong>Keep your No Claim Bonus even after one claim per year.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROPERTY INSURANCE
+══════════════════════════════════════════ -->
+<section class="service-section" id="property" style="background: var(--off-white);">
+  <div class="service-inner reverse">
+    <div class="service-visual">
+      <div class="svc-img-wrap">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" alt="Property insurance home protection" loading="lazy">
+        <div class="svc-img-overlay"></div>
+        <div class="svc-img-caption">Your home is likely your largest asset — protect it properly</div>
+      </div>
+      <div class="detail-card" data-icon="🏠">
+        <span class="detail-card-icon">🏠</span>
+        <h3>What Does Property Insurance Cover?</h3>
+        <p>Many people assume property insurance is only for commercial buildings. Here's why homeowners need it too:</p>
+        <ul class="faq-list">
+          <li><strong>Fire & related perils</strong>Fire, explosion, lightning, and implosion — the primary covered risks for structure and contents.</li>
+          <li><strong>Natural calamities</strong>Flood, cyclone, earthquake — essential in Maharashtra's coastal and flood-prone zones.</li>
+          <li><strong>Burglary & theft</strong>Contents cover protects electronics, jewellery, and valuables stored at home.</li>
+          <li><strong>Structural damage</strong>Protects the physical structure of your home from listed perils.</li>
+          <li><strong>Business premises cover</strong>Stock, machinery, and premises for shops and small businesses.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="service-info">
+      <span class="service-tag">Property Protection</span>
+      <h2 class="service-title">Property Insurance</h2>
+      <p class="service-desc">Your home is likely your largest asset. Property insurance protects it against fire, natural disasters, theft, and structural damage — giving you the confidence that rebuilding won't bankrupt you.</p>
+      <div class="ideal-for">
+        <div class="label">Ideal For</div>
+        <p>Homeowners, tenants with valuable contents, landlords, retail shop owners, small business owners, and anyone in flood-prone or earthquake-risk zones.</p>
+      </div>
+      <ul class="service-features">
+        <li>Home structure and contents cover</li>
+        <li>Fire and allied perils insurance</li>
+        <li>Flood, cyclone, earthquake coverage</li>
+        <li>Burglary and theft protection</li>
+        <li>Commercial property and shop cover</li>
+        <li>Sum insured adequacy review and reinstatement advisory</li>
+      </ul>
+      <a href="contact.html" class="btn-primary">🏠 Protect Your Property</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="cta-band">
+  <div class="cta-band-bg"></div>
+  <div class="cta-band-overlay"></div>
+  <div class="cta-band-inner">
+    <h2>Not Sure Which Service You Need?</h2>
+    <p>Book a free 30-minute consultation. We'll listen to your situation and recommend only what genuinely benefits you.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn-primary">📋 Book Free Consultation</a>
+      <a href="about.html" class="btn-secondary">Meet Your Advisor →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="font-family: 'Cinzel', serif; font-size: 16px; color: var(--green); letter-spacing: 1.5px;">SUKETU SARTHI®</div>
+      <div style="font-size: 10px; color: var(--text-muted); letter-spacing: 1px; text-transform: uppercase; margin-top: 2px;">Insurance & Investments</div>
+      <p>Guna Arth Bima Nivesh — holistic financial protection and wealth planning for families and businesses across Thane and Mumbai since 1994.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="#life">Life Insurance</a>
+      <a href="#health">Health Insurance</a>
+      <a href="#mutual-funds">Mutual Funds</a>
+      <a href="#retirement">Retirement Plans</a>
+      <a href="#vehicle">Vehicle Insurance</a>
+      <a href="#property">Property Insurance</a>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="about.html">About Us</a>
+      <a href="about.html#story">Our Story</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <a href="mailto:dhruva@suketusarthi.com">dhruva@suketusarthi.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Suketu Sarthi Insurance & Investments. All rights reserved.</span>
+    <span>IRDAI Reg. · AMFI Reg. ARN: XXXXXX</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/919XXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+</body>
+</html>
